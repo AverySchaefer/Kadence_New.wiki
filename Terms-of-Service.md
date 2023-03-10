@@ -1,4 +1,3 @@
-# Kadence Terms of Service
 Last Updated: March 9, 2023
 
 Welcome to Kadence. These Terms of Service ("terms") apply to your access and use of any Kadence service. This includes the application itself and any associated software systems created by the Kadence Development Team. 
