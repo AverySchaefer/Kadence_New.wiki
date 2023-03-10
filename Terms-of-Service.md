@@ -5,7 +5,7 @@ Welcome to Kadence. These Terms of Service ("terms") apply to your access and us
 These terms are an agreement between you and Kadence. Throughout these terms, the words "Kadence", "we", "us", and "our" refer to the party in which you have entered an agreement with, that provides you with Kadence services. The term "Kadence Service" refers to any service or functionality given by the Kadence app, even if the functionality or service utilizes outside technology not developed by Kadence itself. By using any Kadence service, or agreeing during the creation of a Kadence account, the user agrees to follow all of the terms and conditions contained herein.
 
 ## Section 1: Read our Privacy Policy
-For information relating to our data storage and collection policies, please read our Privacy Policy. By using any Kadence services, you agree that we can collect, store, and use your data in accordance with the Privacy Policy.
+For information relating to our data storage and collection policies, please read our [Privacy Policy](https://github.com/AverySchaefer/Kadence_New/wiki/Privacy-Policy). By using any Kadence services, you agree that we can collect, store, and use your data in accordance with the [Privacy Policy](https://github.com/AverySchaefer/Kadence_New/wiki/Privacy-Policy).
 
 ## Section 2: Use of Kadence Services
 Persons under the age of 13, or any higher minimum age requirement in the jurisdiction of where the user lives, are not allowed to access Kadence services unless their parent or legal guardian has consented to said access in accordance with local law. Additionally, you cannot access any Kadence service if you are permitted from doing so under applicable laws or if you have previously been suspended or removed from any Kadence service.
