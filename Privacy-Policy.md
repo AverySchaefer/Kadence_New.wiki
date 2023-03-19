@@ -1,4 +1,4 @@
-Last updated: March 14, 2023
+Last updated: March 19, 2023
 
 At Kadence, we value the privacy and security of any information we may have to gather from you. In this policy, we will describe how any of our applications, services, and software ("Services") will collect and store data, what data we collect, how it is used, what control you have over your information, and the measures we take to keep your information secure.
 
@@ -68,4 +68,10 @@ We keep your account identifying information, such as your username, email addre
 ## Our Policies For Children
 We appreciate the importance of taking additional measures to protect children’s privacy. 
 
-Persons under the age of 13, or any higher minimum age in the jurisdiction where that person resides, are not permitted to create accounts unless their parent has consented in accordance with applicable law. If we learn that we have collected the personal information of a child under the relevant minimum age without parental consent, 
+Persons under the age of 13, or any higher minimum age in the jurisdiction where that person resides, are not permitted to create accounts unless their parent has consented in accordance with applicable law. If we learn that we have collected the personal information of a child under the relevant minimum age without parental consent, we will take steps to delete the information as soon as possible.
+
+## Information Security
+We work hard to keep your data safe. We use a combination of technical and administrative controls to maintain the security of your data. Authentication information (such as passwords) is always encrypted before being sent to storage on all of our services. However, no method of transmitting or storing data is completely secure.
+
+## Changes to This Policy
+We will notify you before we make any material changes to this policy and give you an opportunity to review the revised policy before deciding if you would like to continue to use our Services.
